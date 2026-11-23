@@ -1,0 +1,10 @@
+// cl-zkp-poly-commit-stage-8974: Test Suite
+import "../zpc_8974.zk"
+
+fn test_run():
+    res := field_mul_step_8974(7, 11, 101)
+    if res != (77 + 8974) % 101: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-zkp-poly-commit-stage-8974!")

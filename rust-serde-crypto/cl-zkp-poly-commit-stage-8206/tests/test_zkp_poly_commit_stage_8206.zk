@@ -1,0 +1,10 @@
+// cl-zkp-poly-commit-stage-8206: Test Suite
+import "../zpc_8206.zk"
+
+fn test_run():
+    res := field_mul_step_8206(7, 11, 101)
+    if res != (77 + 8206) % 101: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-zkp-poly-commit-stage-8206!")

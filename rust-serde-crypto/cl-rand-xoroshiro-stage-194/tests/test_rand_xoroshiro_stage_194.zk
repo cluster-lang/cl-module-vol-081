@@ -1,0 +1,10 @@
+// cl-rand-xoroshiro-stage-194: Test Suite
+import "../rxo_194.zk"
+
+fn test_run():
+    res := xoroshiro_step_194(1234, 5678)
+    if res != ((1234 ^ 5678) * 9 + 194) & 2147483647: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rand-xoroshiro-stage-194!")
